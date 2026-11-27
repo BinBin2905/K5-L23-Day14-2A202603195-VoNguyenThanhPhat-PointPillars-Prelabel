@@ -1,0 +1,45 @@
+[33m5174a62[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Bonus hướng 1
+[33m4b5df2b[m Day 14: bài nộp
+[33m8932ae6[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m 5b: dự đoán
+[33md86c24f[m Merge pull request #10 from VinUni-AI20k/fix/day14-guide-sync
+[33mf9216ec[m docs: clarify command copying and platform setup
+[33mdfc5db1[m Merge main and preserve the synchronized Day 14 guides
+[33m3e503b0[m docs: regenerate student HTML and PDF from updated guide (#9)
+[33m501f070[m docs: synchronize Day 14 guide across formats
+[33me68b9fb[m Merge pull request #8 from VinUni-AI20k/fix/day14-guide-clarity
+[33me5a8c9d[m docs: clarify the Day 14 lab walkthrough
+[33mc414fa5[m Merge pull request #7 from VinUni-AI20k/fix/qa-day14
+[33me7133ad[m docs: add Day 14 cuboid annotation guideline
+[33m0da828c[m docs: save filtered Day 14 lecture outputs
+[33m0097c56[m Merge pull request #6 from VinUni-AI20k/fix/qa-day14
+[33m219580d[m Move Day 14 command-line tools into scripts
+[33m80149ca[m Merge pull request #4 from VinUni-AI20k/fix/qa-day14
+[33m23d8572[m Sync Day 14 guide with the latest main
+[33m47bc0d2[m Guard Day 14 CVAT exports and clarify learner steps
+[33mdae5f8d[m Merge pull request #5 from VinUni-AI20k/Duc
+[33m1dfd6fc[m Merge branch 'main' of https://github.com/VinUni-AI20k/K5-L23-Day14-PointPillars-Prelabel into Duc
+[33m6503f37[m docs(student): nhúng ảnh base64 vào HTML và chỉnh lịch Pha 0-1 trong buổi lec 09:00-13:00
+[33mf8e9ee6[m docs(student): nhúng ảnh base64 vào HTML và cập nhật Pha 0-1 sang cuối buổi sáng 09:00-13:00
+[33mbe98dd6[m Fix Day 14 release QA issues
+[33m5f40c6e[m fix(io): read ref/pred JSON with utf-8-sig so Notepad-saved files load (#3)
+[33m4ff3b4c[m Merge pull request #2 from VinUni-AI20k/Duc
+[33m10a55a9[m refactor(stdio): reuse vf_common.configure_utf8_stdio in setup and selftest
+[33mffa48bc[m docs(student): đồng bộ quy trình nộp bài qua GitHub commit SHA và bộ hướng dẫn Day 14
+[33m7f0f5e6[m Merge branch 'main' of https://github.com/VinUni-AI20k/K5-L23-Day14-PointPillars-Prelabel into Duc
+[33m4923788[m docs(student): add Day 14 VLearn Markdown, offline timer HTML, A4 PDF, and walkthrough images
+[33ma5f6b9c[m docs(student): fix Docker workflow, Windows PowerShell setup, Track warning, and local CVAT submission
+[33ma0d6c46[m fix(cvat): warn on cuboid tracks, clarify missing --org 404, check existing task before zipping
+[33mda39365[m fix(bev): expand BEV plot radius from 35m to 52m to match 50m scoring range
+[33m0817eda[m fix(cli): validate --set overrides and eliminate %TEMP% leak in pp_sweep
+[33mfb4b01b[m test(detector): scope torch.meshgrid warning filter around model call
+[33m7488040[m fix(detector): run rotated passes sequentially and skip empty sectors
+[33m03b5a48[m fix(setup_pp): remove read-only .git leftovers cleanly on Windows
+[33me273e0b[m fix(windows): enforce UTF-8 stdio and utf-8-sig file I/O, make tests unittest-compatible
+[33m0426963[m docs: point bonus 3D guide at the student's existing Docker CVAT
+[33m4cfc609[m docs: add step-by-step HTML guide for running PointPillars inside CVAT
+[33m465212f[m feat: add optional bonus kit for labeling telemetry and in-CVAT 3D model
+[33m9f5256f[m fix: pad CVAT cuboid points to 16 values
+[33md416922[m test: cover 50 m scoring range in correction cost and compare view
+[33mfe6f535[m fix: score correction cost only within 50 m, matching the lab spec
+[33ma0d7a56[m feat: add before/after comparison and predict-first step
+[33mafb26a7[m feat: day 14 pointpillars pre-label lab

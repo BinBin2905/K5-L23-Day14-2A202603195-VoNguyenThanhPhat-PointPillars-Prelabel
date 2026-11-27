@@ -187,9 +187,8 @@ Phân bố chi tiết (tính từ file v1 bằng `gap_stats.py`):
 2. **1 người, 1 phiên 103 giây** → không suy rộng "tiết kiệm X giờ công" hay "trọng số đúng cho mọi người".
 3. **Script gốc không gắn nhãn từng click là add/del/modify** → chi phí click/giây cho mỗi loại thao tác là **trung bình chung**, không tách được add vs modify chính xác. Các con số "~10 click/thêm" là **ước lượng từ frame 8–9**, không phải đo trực tiếp từng thao tác.
 4. **`active_span_s` gồm thời gian suy nghĩ** → "giây/thao tác" là upper bound, không phải thời gian thao tác tay.
-5. **Hai phiên khác nhau:** metric tổng từ v1 (`1795738432203.json`, 57 click/13 phím/103s); metric per-frame từ v2 (`d14-telemetry-job41.json`, 47 click/24 phím/~147s) — do v2 lỗi `HTTP 406` ở `session-start`. Hai phiên có tổng khác nhau, nên bảng per-frame **không cộng khớp** với metric tổng.
-6. **Frame alignment chưa xác nhận:** bảng per-frame giả định frame 0–11 của telemetry tương ứng 1:1 với 12 frame GT (s02f11 → s05f48). Chưa kiểm chứng bằng cách mở cả hai cùng lúc.
-7. **Không có dữ liệu sửa/xóa:** trọng số 0.5 (sửa) và 0.3 (xóa) **không được kiểm chứng** bởi phiên này.
+5. **Frame alignment chưa xác nhận:** bảng per-frame giả định frame 0–11 của telemetry tương ứng 1:1 với 12 frame GT (s02f11 → s05f48). Chưa kiểm chứng bằng cách mở cả hai cùng lúc.
+6. **Không có dữ liệu sửa/xóa:** trọng số 0.5 (sửa) và 0.3 (xóa) **không được kiểm chứng** bởi phiên này.
 
 ### 12. Kết luận
 
