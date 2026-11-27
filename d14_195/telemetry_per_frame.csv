@@ -1,0 +1,2 @@
+file,job_id,canvas_clicks,shortcut_keys,median_click_gap_ms,mean_click_dist_px,keyboard_ratio,active_span_s,top_keys
+d14-telemetry-job41.json,41,57,13,1530,108,0.19,103,Ctrl+v×4 Ctrl+s×4 f×3 Ctrl+c×2
